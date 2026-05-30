@@ -10,13 +10,13 @@ Before making this repository public:
       private user data, internal URLs, or admin-only identifiers.
 - [ ] Run `./scripts/public-audit.sh`.
 - [ ] Run `git status --short` and review every tracked file.
-- [ ] Verify the hackathon rules allow a documentation-only public repository
-      with private source available separately if requested.
+- [ ] Confirm the public materials point visitors to the product, video, or
+      walkthrough instead of internal implementation notes.
 
 Suggested GitHub visibility: public only after the audit passes.
 
 Suggested repository description:
 
-> Public hackathon submission package for Saymore, an AI agent marketplace and
-> task workspace. Production source is private; this repo contains public-safe
-> product, architecture, demo, and review materials.
+> Public product showcase for Saymore, an AI agent marketplace and task
+> workspace. Includes product overview, architecture notes, and public-safe
+> walkthrough materials.

@@ -6,9 +6,8 @@ runtime data.
 
 ## When To Use This Process
 
-Use controlled source review if a hackathon judge, sponsor, or technical
-reviewer needs evidence that the product is implemented beyond the public
-documentation package.
+Use controlled source review if a sponsor, partner, or technical reviewer needs
+evidence that the product is implemented beyond the public showcase package.
 
 ## Review Options
 
@@ -17,7 +16,7 @@ documentation package.
 | Private repository invitation | Deep technical review | Grant least-privilege, time-limited access where possible. |
 | Recorded code walkthrough | Async review | Show architecture and selected files without exposing credentials. |
 | Live screen share | Interactive Q&A | Use a clean local environment and demo account. |
-| Redacted diff export | Focused verification | Include only files relevant to the judged feature. |
+| Redacted diff export | Focused verification | Include only files relevant to the reviewed feature. |
 | Commit hash attestation | Build provenance | Pair with private review access or a live walkthrough. |
 
 ## Review Boundaries
@@ -28,7 +27,7 @@ Do not share:
 - Production deployment configuration.
 - User data, billing data, analytics exports, logs, or local database dumps.
 - Private keys, wallet material, signing credentials, or webhook secrets.
-- Internal documents unrelated to the hackathon submission.
+- Internal documents unrelated to the public product showcase.
 
 ## Suggested Reviewer Note
 

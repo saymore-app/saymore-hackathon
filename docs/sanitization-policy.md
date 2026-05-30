@@ -6,7 +6,7 @@ This public repository is designed to be safe for open publication.
 
 - High-level product description.
 - Public-safe architecture overview.
-- Demo and judging notes.
+- Product overview and showcase notes.
 - Publication checklist.
 - A local audit script for common sensitive-file mistakes.
 
@@ -30,7 +30,8 @@ This public repository is designed to be safe for open publication.
   models, migration files, tests, or deployment templates.
 - Keep diagrams and examples at product or architecture level.
 - Put screenshots, thumbnails, and public diagrams in `assets/` only after
-  checking `assets/README.md`.
+  confirming they do not expose private users, credentials, logs, internal URLs,
+  or local file paths.
 - Run `./scripts/public-audit.sh` before publishing or pushing changes.
 
 ## Review Boundary

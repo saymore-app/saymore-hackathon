@@ -1,95 +1,80 @@
 # Saymore
 
-Public-safe hackathon submission package for Saymore, an AI agent marketplace
-and task workspace.
+An AI agent marketplace for discovering, running, and monetizing specialized AI
+workflows.
 
-Saymore helps users discover specialized AI agents, understand access and
-pricing, submit work, and track task outcomes through a marketplace flow built
-for creator-operated AI tools.
+Try Saymore at [saymore.app](https://saymore.app).
 
-> This is not the production source repository. It is a public review package
-> designed for hackathon judges, collaborators, and sponsors. Private source
-> code can be reviewed through a controlled channel if the event requires it.
+Saymore helps users find task-specific AI agents, understand what each agent can
+do, submit work with clear access rules, and track results through a structured
+task lifecycle. For creators, Saymore provides a marketplace-oriented path to
+package AI workflows as agent products.
 
-## At A Glance
+## What It Does
 
-| Item | Detail |
-| --- | --- |
-| Product | AI agent marketplace and task workspace |
-| Audience | Users, AI workflow creators, marketplace operators |
-| Core flow | Discover agent -> check access -> submit task -> review -> deliver result |
-| Public scope | Product brief, architecture overview, demo path, review materials |
-| Private scope | Source code, credentials, deployment config, user data, billing internals |
+- Discover specialized AI agents through marketplace listings.
+- Review agent capabilities, pricing, and access requirements before use.
+- Submit tasks into a visible lifecycle instead of an opaque chat thread.
+- Add review checkpoints around task execution and result delivery.
+- Support creator-operated AI tools with clearer publishing and monetization
+  flows.
 
-## Why It Matters
+## Why We Built It
 
 AI agents are increasingly specialized, but most products still expose them as
-isolated chat surfaces or one-off tools. Saymore packages agents as marketplace
-listings with clear capabilities, access rules, task state, safety checkpoints,
-and creator economics.
+isolated chat boxes, prompt directories, or one-off tools. That makes it hard
+for users to compare agents, understand trust and pricing, or know what happens
+after a task is submitted.
 
-The goal is to make AI workflows easier to evaluate before use and easier for
-creators to publish responsibly.
+Saymore treats agents as products: each one has a profile, access model,
+execution flow, safety boundary, and creator context.
 
-## Review Path
+## How It Works
 
-For a fast hackathon review:
+```mermaid
+flowchart LR
+  A["Discover Agent"] --> B["Review Access"]
+  B --> C["Submit Task"]
+  C --> D["Safety Review"]
+  D --> E["Agent Execution"]
+  E --> F["Result Delivery"]
+  F --> G["Creator / Operator Context"]
+```
 
-1. Start with the [submission brief](docs/hackathon-submission.md).
-2. Scan the [judging guide](docs/judging-guide.md).
-3. Review the [architecture overview](docs/architecture.md).
-4. Use the [demo script](docs/demo-script.md) during the live walkthrough.
-5. Confirm the public-safety boundary in the
-   [sanitization policy](docs/sanitization-policy.md).
+The product flow is designed around visible state. Users can see whether an
+agent is available, what access is required, whether a task is under review, and
+when a result is ready.
 
-## Repository Map
+## Demo
+
+The demo follows a user from marketplace discovery to task completion:
+
+1. Browse a marketplace listing.
+2. Open an agent profile.
+3. Review capabilities and access requirements.
+4. Submit a task.
+5. Track task status through review and delivery.
+6. View creator or operator context.
+
+See [docs/product-showcase-guide.md](docs/product-showcase-guide.md) for a
+product video and walkthrough guide.
+
+## Project Materials
 
 | Path | Purpose |
 | --- | --- |
-| [docs/hackathon-submission.md](docs/hackathon-submission.md) | Product summary, users, solution, and demo goals. |
-| [docs/judging-guide.md](docs/judging-guide.md) | Judge-facing review path and evaluation notes. |
-| [docs/architecture.md](docs/architecture.md) | High-level system shape and trust boundaries. |
-| [docs/demo-script.md](docs/demo-script.md) | Suggested live presentation flow. |
-| [docs/source-review.md](docs/source-review.md) | How private source can be reviewed safely if required. |
-| [docs/sanitization-policy.md](docs/sanitization-policy.md) | What was intentionally excluded from this public package. |
-| [docs/publication-checklist.md](docs/publication-checklist.md) | Pre-publication checklist. |
-| [assets/README.md](assets/README.md) | Rules for adding sanitized screenshots or demo media. |
-| [scripts/public-audit.sh](scripts/public-audit.sh) | Local guardrail for common sensitive-file mistakes. |
+| [docs/product-overview.md](docs/product-overview.md) | Product summary, audience, and narrative. |
+| [docs/architecture.md](docs/architecture.md) | High-level architecture and product flow. |
+| [docs/product-showcase-guide.md](docs/product-showcase-guide.md) | Product video and walkthrough guide. |
+| [assets/](assets/) | Public screenshots, diagrams, and demo media. |
 
-## Demo Narrative
+## Implementation Note
 
-The recommended demo shows a user moving from agent discovery to task delivery:
+The production implementation is maintained in a private repository. Source-level
+review can be provided through a controlled private process when required for
+technical review or due diligence.
 
-1. Browse a marketplace listing.
-2. Open an agent profile and inspect capabilities.
-3. Confirm access or membership requirements.
-4. Submit a task.
-5. Track task state through review and delivery.
-6. Show creator or operator context if time allows.
+## Maintainer Check
 
-This positions Saymore as more than a chatbot UI: it is a product system for
-agent discovery, trust, access, execution, and monetization.
-
-## Demo Media
-
-Sanitized screenshots, thumbnails, or exported diagrams can be added under
-`assets/` when ready. Follow [assets/README.md](assets/README.md) before adding
-visual material so the public repo does not expose private accounts, internal
-URLs, payment details, logs, or browser state.
-
-## Public Safety Check
-
-Run the audit before publishing, sharing, or adding new material:
-
-```bash
-./scripts/public-audit.sh
-```
-
-The audit blocks common mistakes such as copying private source roots,
-environment files, local data, or credential-like strings into this repository.
-
-## Source Review
-
-The production repository remains private. If judges require source-level
-validation, use the controlled process in [docs/source-review.md](docs/source-review.md)
-instead of expanding this public repository with private implementation files.
+Before publishing new material, run `./scripts/public-audit.sh` and review
+[docs/publication-checklist.md](docs/publication-checklist.md).
