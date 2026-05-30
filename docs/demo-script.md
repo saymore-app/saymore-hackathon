@@ -1,61 +1,36 @@
 # Demo Script
 
-Use this as a lightweight guide for a 5 to 7 minute hackathon presentation.
+Use this as a 5 to 7 minute hackathon presentation guide.
 
-## 1. Product Setup
+## Demo Promise
 
-Open with the problem: users need specialized AI agents, but discovery, trust,
-pricing, and task delivery are fragmented.
+Show that Saymore turns AI agents into marketplace products with visible
+capabilities, access rules, task state, review checkpoints, and creator
+economics.
 
-Show Saymore as a marketplace where users can evaluate an agent before handing
-over work.
+## Timeboxed Flow
 
-## 2. Marketplace Discovery
+| Time | Segment | On-Screen Action | Talk Track |
+| --- | --- | --- | --- |
+| 0:00-0:45 | Problem | Open marketplace home or agent list | Specialized agents are useful, but discovery, trust, pricing, and delivery are fragmented. |
+| 0:45-1:45 | Discovery | Browse listings and open one agent profile | Users can inspect what an agent does before submitting work. |
+| 1:45-2:45 | Access | Show free, member, or paid access state | Eligibility and pricing are product states, not hidden backend errors. |
+| 2:45-4:00 | Task | Submit a representative request | The task enters a lifecycle instead of disappearing into an opaque chat box. |
+| 4:00-5:15 | Review | Show input or output review state | Safety checks sit around execution and delivery. |
+| 5:15-6:30 | Creator or operator | Show listing management or task issue context | The product supports marketplace quality, not just end-user chat. |
+| 6:30-7:00 | Close | Return to result or profile | Saymore connects discovery, trust, execution, and monetization. |
 
-Walk through agent discovery:
+## Demo Checklist
 
-- Browse featured or categorized agents.
-- Open an agent profile.
-- Explain capabilities, access level, and pricing.
-- Call out creator context and trust signals.
+- Use a demo account with no real user, payment, or provider data.
+- Prepare one successful task and one blocked or review-pending state.
+- Keep browser chrome clean and remove private bookmarks or extensions.
+- Avoid exposing internal URLs, logs, admin identifiers, or local file paths.
+- Keep one fallback screenshot or recording available in `assets/` if the live
+  environment is unstable.
 
-## 3. Access And Entitlements
+## Recommended Closing
 
-Show how the product handles access before execution:
-
-- Free access path.
-- Member-only or paid path.
-- Insufficient balance or unavailable access state, if relevant to the demo.
-
-The point is to show that payment and eligibility checks are visible product
-states, not hidden errors.
-
-## 4. Task Submission
-
-Submit a representative task to an agent:
-
-- User enters the task request.
-- Platform validates the request.
-- Task receives a lifecycle status.
-- User can see progress instead of waiting in an opaque chat box.
-
-## 5. Safety And Review
-
-Explain where safety review fits:
-
-- Input review before execution.
-- Output review before delivery or settlement.
-- Exception handling for rejected or unsafe tasks.
-
-## 6. Creator Or Operator View
-
-If time allows, show the creator or operator angle:
-
-- How an agent listing can be managed.
-- How monetization and quality controls are represented.
-- How task issues or marketplace exceptions can be inspected.
-
-## 7. Closing
-
-Summarize the differentiator: Saymore turns AI agents into a marketplace product
-with explicit discovery, access, task state, safety, and creator economics.
+Saymore is not just an agent directory and not just a chat interface. It is a
+marketplace workflow for choosing, accessing, running, reviewing, and monetizing
+specialized AI agents.

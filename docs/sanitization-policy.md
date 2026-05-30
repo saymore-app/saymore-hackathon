@@ -29,6 +29,8 @@ This public repository is designed to be safe for open publication.
 - Do not paste snippets from private handlers, services, repositories, database
   models, migration files, tests, or deployment templates.
 - Keep diagrams and examples at product or architecture level.
+- Put screenshots, thumbnails, and public diagrams in `assets/` only after
+  checking `assets/README.md`.
 - Run `./scripts/public-audit.sh` before publishing or pushing changes.
 
 ## Review Boundary

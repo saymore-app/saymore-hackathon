@@ -5,6 +5,7 @@ Before making this repository public:
 - [ ] Confirm no private source directories were copied.
 - [ ] Confirm no real environment files or provider settings exist.
 - [ ] Confirm no user, billing, analytics, or log data exists.
+- [ ] Confirm README links work and the review path is clear.
 - [ ] Confirm screenshots or videos, if added later, do not show secrets,
       private user data, internal URLs, or admin-only identifiers.
 - [ ] Run `./scripts/public-audit.sh`.

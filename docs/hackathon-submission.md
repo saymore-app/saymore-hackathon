@@ -1,9 +1,9 @@
 # Hackathon Submission
 
-## Project
+## Project Summary
 
-Saymore is an AI agent marketplace and task workspace for discovering, trying,
-and paying for specialized AI agents.
+Saymore is an AI agent marketplace and task workspace for discovering,
+evaluating, trying, and paying for specialized AI agents.
 
 ## Problem
 
@@ -25,6 +25,16 @@ Saymore combines marketplace discovery with a task lifecycle:
 - Platform safety checkpoints are designed into the task path instead of being
   treated as an afterthought.
 
+## Differentiation
+
+Saymore is not only a prompt directory and not only a chatbot wrapper. It treats
+each agent as a product with discovery metadata, access rules, task state,
+review boundaries, and creator economics.
+
+That matters because the hard parts of real AI agent usage are often outside
+the model call: deciding which agent to trust, knowing what it costs, tracking
+whether work is in progress, and handling exceptions responsibly.
+
 ## Target Users
 
 - Users who want task-specific AI agents rather than a generic chatbot.
@@ -40,6 +50,14 @@ The live demo should show:
 - Task submission with visible lifecycle state changes.
 - Review or safety checkpoints before results are delivered.
 - Creator or operator context for managing marketplace quality.
+
+## Success Criteria
+
+- A judge can understand the product in under two minutes from the README.
+- The live demo can show a full marketplace-to-task flow.
+- The public repo can be shared without exposing source, credentials, user data,
+  deployment details, or proprietary implementation internals.
+- Source-level review remains possible through a separate controlled channel.
 
 ## Evaluation Notes
 

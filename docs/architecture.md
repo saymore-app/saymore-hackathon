@@ -19,6 +19,29 @@ flowchart LR
   T --> R["Agent Runtime Boundary"]
 ```
 
+## Request Lifecycle
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant Web as Web Experience
+  participant API as Core API
+  participant Access as Access Policy
+  participant Review as Safety Review
+  participant Runtime as Agent Runtime Boundary
+
+  User->>Web: Select agent and submit task
+  Web->>API: Send authenticated task request
+  API->>Access: Check plan, credits, and agent rules
+  Access-->>API: Allow, block, or request action
+  API->>Review: Validate task input
+  Review-->>API: Approved or rejected
+  API->>Runtime: Dispatch approved task
+  Runtime-->>API: Return result or exception
+  API->>Review: Review output before delivery
+  API-->>Web: Deliver status and result
+```
+
 ## Primary Areas
 
 | Area | Responsibility |
@@ -30,6 +53,15 @@ flowchart LR
 | Task lifecycle | Submission, validation, review, execution boundary, delivery, and post-run status. |
 | Safety review | Input and output review checkpoints for marketplace trust. |
 | Observability | Operational visibility for failures, exceptions, and marketplace health. |
+
+## Design Principles
+
+- Keep marketplace discovery separate from task execution.
+- Make access and pricing visible before users submit meaningful work.
+- Treat task state as a first-class product surface.
+- Put input and output review around execution boundaries.
+- Keep integrations behind service boundaries instead of exposing provider
+  details to the client.
 
 ## Trust Boundaries
 

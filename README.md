@@ -1,55 +1,95 @@
-# Saymore Hackathon Public Submission
+# Saymore
 
-This repository is the public review package for Saymore. It is intentionally
-documentation-only: the production source code, deployment configuration,
-credentials, private implementation details, and user data are not included.
+Public-safe hackathon submission package for Saymore, an AI agent marketplace
+and task workspace.
 
-## What Saymore Is
+Saymore helps users discover specialized AI agents, understand access and
+pricing, submit work, and track task outcomes through a marketplace flow built
+for creator-operated AI tools.
 
-Saymore is an AI agent marketplace and task workspace. It helps users discover
-specialized agents, understand access and pricing, submit tasks, and review
-results through a product flow designed for creator-built AI tools.
+> This is not the production source repository. It is a public review package
+> designed for hackathon judges, collaborators, and sponsors. Private source
+> code can be reviewed through a controlled channel if the event requires it.
 
-The private implementation uses a web frontend, a core API service, billing and
-entitlement logic, task lifecycle controls, safety review checkpoints, and
-creator-facing marketplace operations. This public package focuses on the
-problem, architecture, demo path, and evaluation material without exposing the
-implementation.
+## At A Glance
 
-## Public Repo Contents
+| Item | Detail |
+| --- | --- |
+| Product | AI agent marketplace and task workspace |
+| Audience | Users, AI workflow creators, marketplace operators |
+| Core flow | Discover agent -> check access -> submit task -> review -> deliver result |
+| Public scope | Product brief, architecture overview, demo path, review materials |
+| Private scope | Source code, credentials, deployment config, user data, billing internals |
+
+## Why It Matters
+
+AI agents are increasingly specialized, but most products still expose them as
+isolated chat surfaces or one-off tools. Saymore packages agents as marketplace
+listings with clear capabilities, access rules, task state, safety checkpoints,
+and creator economics.
+
+The goal is to make AI workflows easier to evaluate before use and easier for
+creators to publish responsibly.
+
+## Review Path
+
+For a fast hackathon review:
+
+1. Start with the [submission brief](docs/hackathon-submission.md).
+2. Scan the [judging guide](docs/judging-guide.md).
+3. Review the [architecture overview](docs/architecture.md).
+4. Use the [demo script](docs/demo-script.md) during the live walkthrough.
+5. Confirm the public-safety boundary in the
+   [sanitization policy](docs/sanitization-policy.md).
+
+## Repository Map
 
 | Path | Purpose |
 | --- | --- |
-| `docs/hackathon-submission.md` | Product summary, target users, and judging notes. |
-| `docs/architecture.md` | High-level architecture and trust boundaries. |
-| `docs/demo-script.md` | Suggested live demo flow for hackathon review. |
-| `docs/sanitization-policy.md` | What was intentionally omitted and why. |
-| `docs/publication-checklist.md` | Checklist before making the repo public. |
-| `scripts/public-audit.sh` | Local guardrail that checks for common sensitive files and source roots. |
+| [docs/hackathon-submission.md](docs/hackathon-submission.md) | Product summary, users, solution, and demo goals. |
+| [docs/judging-guide.md](docs/judging-guide.md) | Judge-facing review path and evaluation notes. |
+| [docs/architecture.md](docs/architecture.md) | High-level system shape and trust boundaries. |
+| [docs/demo-script.md](docs/demo-script.md) | Suggested live presentation flow. |
+| [docs/source-review.md](docs/source-review.md) | How private source can be reviewed safely if required. |
+| [docs/sanitization-policy.md](docs/sanitization-policy.md) | What was intentionally excluded from this public package. |
+| [docs/publication-checklist.md](docs/publication-checklist.md) | Pre-publication checklist. |
+| [assets/README.md](assets/README.md) | Rules for adding sanitized screenshots or demo media. |
+| [scripts/public-audit.sh](scripts/public-audit.sh) | Local guardrail for common sensitive-file mistakes. |
 
-## What Is Not Included
+## Demo Narrative
 
-- Production application source code.
-- Private API handlers, domain services, database models, migrations, or tests.
-- Real environment files, credentials, keys, tokens, provider settings, or
-  deployment configuration.
-- User data, payment data, private logs, analytics exports, or local runtime
-  artifacts.
-- Internal planning documents that reveal proprietary implementation details.
+The recommended demo shows a user moving from agent discovery to task delivery:
 
-## How To Review
+1. Browse a marketplace listing.
+2. Open an agent profile and inspect capabilities.
+3. Confirm access or membership requirements.
+4. Submit a task.
+5. Track task state through review and delivery.
+6. Show creator or operator context if time allows.
 
-1. Read `docs/hackathon-submission.md` for the product pitch and judging angle.
-2. Read `docs/architecture.md` for the system shape and risk boundaries.
-3. Use `docs/demo-script.md` during the live presentation.
-4. Run the public safety audit:
+This positions Saymore as more than a chatbot UI: it is a product system for
+agent discovery, trust, access, execution, and monetization.
 
-   ```bash
-   ./scripts/public-audit.sh
-   ```
+## Demo Media
 
-## Source Availability
+Sanitized screenshots, thumbnails, or exported diagrams can be added under
+`assets/` when ready. Follow [assets/README.md](assets/README.md) before adding
+visual material so the public repo does not expose private accounts, internal
+URLs, payment details, logs, or browser state.
 
-The production repository remains private. For hackathon judging, source access
-can be provided separately through a controlled review channel if required by
-the event rules.
+## Public Safety Check
+
+Run the audit before publishing, sharing, or adding new material:
+
+```bash
+./scripts/public-audit.sh
+```
+
+The audit blocks common mistakes such as copying private source roots,
+environment files, local data, or credential-like strings into this repository.
+
+## Source Review
+
+The production repository remains private. If judges require source-level
+validation, use the controlled process in [docs/source-review.md](docs/source-review.md)
+instead of expanding this public repository with private implementation files.
