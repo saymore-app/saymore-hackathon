@@ -1,0 +1,17 @@
+.DS_Store
+**/.DS_Store
+
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.sqlite
+*.db
+
+node_modules/
+.next/
+coverage/
+logs/
+tmp/
+.local/
